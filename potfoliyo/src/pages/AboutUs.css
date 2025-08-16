@@ -1,0 +1,53 @@
+.about-section {
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40); 
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Profile Image */
+.about-img {
+  border-radius: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.about-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Highlighted keyword */
+.highlight {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+/* About list */
+.about-list {
+  list-style: none;
+  padding: 0;
+}
+.about-list li {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ddd;
+}
+.about-list i {
+  color: #ff6b6b;
+  font-size: 1.2rem;
+}
+
+/* Button */
+.btn-outline-light {
+  border: 2px solid #fff;
+  transition: all 0.3s ease;
+}
+.btn-outline-light:hover {
+  background: #ff6b6b;
+  border-color: #ff6b6b;
+  color: #fff;
+}

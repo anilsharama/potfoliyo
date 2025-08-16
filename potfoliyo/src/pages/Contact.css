@@ -1,0 +1,124 @@
+/* Contact Section Background */
+.contact-section {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 20px;
+}
+
+/* Floating glowing dots in background */
+.contact-section::before,
+.contact-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  animation: float 10s infinite ease-in-out alternate;
+}
+
+.contact-section::before {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+}
+
+.contact-section::after {
+  width: 250px;
+  height: 250px;
+  bottom: -120px;
+  right: -100px;
+}
+
+@keyframes float {
+  from { transform: translateY(0px) translateX(0px); }
+  to { transform: translateY(40px) translateX(40px); }
+}
+
+/* Form Container - Glassmorphism */
+.contact-section form {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-section form:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Labels */
+.contact-section .form-label {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.contact-section .form-control {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 15px;
+  background: rgba(255, 255, 255, 0.85);
+  transition: all 0.3s ease;
+}
+
+.contact-section .form-control:focus {
+  background: #fff;
+  box-shadow: 0 0 12px rgba(0, 123, 255, 0.5);
+  transform: scale(1.02);
+}
+
+/* Button */
+.contact-section .btn-primary {
+  background: linear-gradient(135deg, #ff6b6b, #d946ef);
+  border: none;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 12px 35px;
+  transition: all 0.3s ease;
+}
+
+.contact-section .btn-primary:hover {
+  background: linear-gradient(135deg, #d946ef, #6b21a8);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(217, 70, 239, 0.5);
+}
+
+/* Alerts */
+.contact-section .alert {
+  border-radius: 12px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+.contact-section h2 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Social Links */
+.contact-social {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.contact-social a {
+  color: #fff;
+  font-size: 1.8rem;
+  transition: all 0.3s ease;
+}
+
+.contact-social a:hover {
+  color: #ff6b6b;
+  transform: scale(1.2);
+}
